@@ -23,13 +23,18 @@
 *.ttf  binary
 
 # Exclude development and metadata files from distribution archive
-*               export-ignore
-/src/          -export-ignore
-/src/**        -export-ignore
-/composer.json -export-ignore
-/README.md     -export-ignore
-/CHANGELOG.md  -export-ignore
-/LICENSE.md    -export-ignore
+/docs                             export-ignore
+/tests                            export-ignore
+/.editorconfig                    export-ignore
+/.gitattributes                   export-ignore
+/.gitignore                       export-ignore
+/.php-cs-fixer.dist.php           export-ignore
+/.phpunit-watcher.yml             export-ignore
+/composer-dependency-analyser.php export-ignore
+/infection.json.dist              export-ignore
+/phpunit.xml.dist                 export-ignore
+/psalm.xml                        export-ignore
+/rector.php                       export-ignore
 
 # Avoid merge conflicts in CHANGELOG
 # https://about.gitlab.com/2015/02/10/gitlab-reduced-merge-conflicts-by-90-percent-with-changelog-placeholders/
